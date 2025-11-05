@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Dark mode support */
+@layer base {
+  html {
+    @apply transition-colors duration-200;
+  }
+}
+
+/* Dark mode classes */
+.dark .bg-white { @apply bg-gray-900; }
+.dark .text-gray-700 { @apply text-gray-300; }
+.dark .text-gray-500 { @apply text-gray-400; }
+.dark .border { @apply border-gray-700; }
+.dark .bg-gray-200 { @apply bg-gray-800; }
+.dark input, .dark select { @apply bg-gray-800 border-gray-600 text-white; }
